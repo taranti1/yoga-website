@@ -30,120 +30,6 @@ export default function RetreatFeature() {
         </div>
       </div>
 
-      {/* ─── Petite Reiki Retreat ─── */}
-      <div id="petite-retreat">
-        <SectionWrapper background="sand">
-          <div className="grid gap-12 lg:grid-cols-2 lg:gap-20 items-center">
-            {/* Text Content */}
-            <motion.div
-              initial={{ opacity: 0, x: -30 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true, margin: "-100px" }}
-              transition={{ duration: 0.6, ease: "easeOut" }}
-            >
-              <span className="font-body text-xs uppercase tracking-[0.2em] text-clay mb-4 block">
-                Signature Offering
-              </span>
-              <h2 className="font-heading text-4xl md:text-5xl text-deep-forest font-light mb-4">
-                Petite Retreat at Orchard View Lavender Farm
-              </h2>
-              <div className="font-body text-sm text-charcoal/80 space-y-1 mb-6">
-                <p className="font-semibold text-deep-forest">Friday, September 18, 2026</p>
-                <p>11:00 AM – 3:00 PM</p>
-                <p>Orchard View Lavender Farm</p>
-                <p>Port Murray, NJ</p>
-              </div>
-              <p className="font-body text-charcoal/80 leading-relaxed mb-4">
-                Join Cynthia Tarantino, Reiki Master, and Stefanie Haberman,
-                Restorative Yoga teacher, at this petite retreat for nourishment,
-                connection, and self care in the peaceful garden of the farm.
-              </p>
-              <p className="font-body text-charcoal/80 leading-relaxed mb-4">
-                Escape for a day of renewal surrounded by rows of fragrant lavender
-                and rolling green hills. This signature petite retreat weaves
-                together gentle yoga, reiki healing, guided meditation, and mindful
-                connection with nature.
-              </p>
-              <p className="font-body text-charcoal/80 leading-relaxed mb-4">
-                You will have space to breathe, restore, and reconnect with
-                yourself. Whether you are new to yoga and reiki or a seasoned
-                practitioner, this intimate gathering offers something deeply
-                nourishing for everyone.
-              </p>
-              <p className="font-body text-charcoal/80 leading-relaxed mb-2">
-                The event will include:
-              </p>
-              <ul className="font-body text-charcoal/80 text-sm leading-relaxed mb-6 space-y-1.5 pl-1">
-                <li className="flex items-start gap-2">
-                  <span className="text-sage mt-1">•</span>
-                  Guided breathwork
-                </li>
-                <li className="flex items-start gap-2">
-                  <span className="text-sage mt-1">•</span>
-                  Restorative yoga
-                </li>
-                <li className="flex items-start gap-2">
-                  <span className="text-sage mt-1">•</span>
-                  Individual hands-on Reiki assists
-                </li>
-                <li className="flex items-start gap-2">
-                  <span className="text-sage mt-1">•</span>
-                  Flower ceremony
-                </li>
-                <li className="flex items-start gap-2">
-                  <span className="text-sage mt-1">•</span>
-                  Delicious healthy lunch
-                </li>
-              </ul>
-              <p className="font-body text-sm text-charcoal/60 italic mb-2">
-                Space is limited. All levels of yoga experience are welcome.
-              </p>
-              <p className="font-body text-charcoal/80 leading-relaxed mb-4">
-                Registration opens July 27. To reserve your spot, please email
-                me with &ldquo;I&rsquo;m In!&rdquo; in the subject line. To
-                hold your spot, please Venmo $175 to @cynthia-tarantino.
-              </p>
-              <p className="font-heading text-lg text-deep-forest mb-8">
-                $175 per person
-              </p>
-              <Button href="/contact" variant="primary" size="lg">
-                Reserve Your Spot
-              </Button>
-            </motion.div>
-
-            {/* Image Grid */}
-            <motion.div
-              initial={{ opacity: 0, x: 30 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true, margin: "-100px" }}
-              transition={{ duration: 0.6, ease: "easeOut", delay: 0.15 }}
-              className="grid grid-cols-2 gap-4"
-            >
-              {retreatImages.map((src, i) => (
-                <div
-                  key={src}
-                  className={`relative overflow-hidden rounded-2xl ${
-                    i === 0 ? "col-span-2 h-64" : "h-48"
-                  }`}
-                >
-                  <Image
-                    src={src}
-                    alt={`Lavender farm retreat ${i + 1}`}
-                    fill
-                    className="object-cover hover:scale-105 transition-transform duration-500"
-                    sizes={
-                      i === 0
-                        ? "(max-width: 1024px) 100vw, 50vw"
-                        : "(max-width: 1024px) 50vw, 25vw"
-                    }
-                  />
-                </div>
-              ))}
-            </motion.div>
-          </div>
-        </SectionWrapper>
-      </div>
-
       {/* ─── Ground in Autumn ─── */}
       <div id="ground-in-autumn">
         <SectionWrapper background="warm-white">
@@ -228,8 +114,16 @@ export default function RetreatFeature() {
               <p className="font-body text-xs uppercase tracking-wider text-sage font-semibold mb-2">
                 Level I and Level II Training
               </p>
-              <p className="font-body text-sm font-semibold text-deep-forest mb-6">
-                Next Offering Fall/Winter 2026
+              <p className="font-body text-sm text-charcoal/60 mb-1">
+                Sunday 10/18 &amp; Sunday 10/25, 10:00 AM&ndash;3:00 PM
+              </p>
+              <p className="font-body text-sm text-charcoal/60 mb-6">
+                In person at Alluem Yoga Studio, Cranford, NJ
+              </p>
+              <p className="font-body text-charcoal/80 leading-relaxed mb-4">
+                Do you want to learn about energy healing, or are you ready to
+                deepen your Reiki practice? No prior experience is required, and
+                practicing Reiki students are just as welcome.
               </p>
               <p className="font-body text-charcoal/80 leading-relaxed mb-6">
                 Join Reiki Master-Teacher, Cynthia Tarantino, for a
@@ -284,7 +178,7 @@ export default function RetreatFeature() {
                 Investment
               </p>
               <p className="font-body text-charcoal/80 text-sm leading-relaxed mb-6">
-                $375 includes Reiki I &amp; II training, manuals, attunements,
+                $425 includes Reiki I &amp; II training, manuals, attunements,
                 hands-on practice, and a Level Reiki I and Reiki II certification
                 upon completion of the classes.
               </p>
@@ -307,7 +201,14 @@ export default function RetreatFeature() {
                 To Register
               </p>
               <p className="font-body text-charcoal/80 text-sm leading-relaxed mb-8">
-                Please email me through the contact form and send Venmo
+                Please email me at{" "}
+                <a
+                  href="mailto:ctarantino991@comcast.net?subject=I'm%20In!"
+                  className="text-sage underline underline-offset-2 hover:text-deep-forest transition-colors"
+                >
+                  ctarantino991@comcast.net
+                </a>{" "}
+                with &ldquo;I&rsquo;m In!&rdquo; and send Venmo
                 @Cynthia-Tarantino or Zelle with Cynthia Tarantino to hold your
                 spot!
               </p>
@@ -327,7 +228,7 @@ export default function RetreatFeature() {
               <div className="relative aspect-[3/4] overflow-hidden rounded-2xl">
                 <Image
                   src="/images/reiki/training/training-4.jpg"
-                  alt="The Art of Reiki — Level I and Level II Training"
+                  alt="The Art of Reiki: Level I and Level II Training"
                   fill
                   className="object-cover hover:scale-105 transition-transform duration-500"
                   sizes="(max-width: 1024px) 100vw, 50vw"
@@ -350,6 +251,75 @@ export default function RetreatFeature() {
             Recent gatherings we were grateful to share
           </p>
         </div>
+      </div>
+
+      {/* ─── Petite Reiki Retreat (past) ─── */}
+      <div id="petite-retreat">
+        <SectionWrapper background="warm-white">
+          <div className="grid gap-12 lg:grid-cols-2 lg:gap-20 items-center">
+            {/* Image Grid */}
+            <motion.div
+              initial={{ opacity: 0, x: -30 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true, margin: "-100px" }}
+              transition={{ duration: 0.6, ease: "easeOut" }}
+              className="order-2 lg:order-1 grid grid-cols-2 gap-4"
+            >
+              {retreatImages.map((src, i) => (
+                <div
+                  key={src}
+                  className={`relative overflow-hidden rounded-2xl ${
+                    i === 0 ? "col-span-2 h-64" : "h-48"
+                  }`}
+                >
+                  <Image
+                    src={src}
+                    alt={`Lavender farm retreat ${i + 1}`}
+                    fill
+                    className="object-cover hover:scale-105 transition-transform duration-500"
+                    sizes={
+                      i === 0
+                        ? "(max-width: 1024px) 100vw, 50vw"
+                        : "(max-width: 1024px) 50vw, 25vw"
+                    }
+                  />
+                </div>
+              ))}
+            </motion.div>
+
+            {/* Text Content */}
+            <motion.div
+              initial={{ opacity: 0, x: 30 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true, margin: "-100px" }}
+              transition={{ duration: 0.6, ease: "easeOut", delay: 0.15 }}
+              className="order-1 lg:order-2"
+            >
+              <span className="inline-block font-body text-xs uppercase tracking-[0.2em] text-charcoal/60 bg-charcoal/5 rounded-full px-3 py-1 mb-4">
+                Past Event &middot; September 2026
+              </span>
+              <h2 className="font-heading text-3xl md:text-4xl text-deep-forest font-light mb-2">
+                Petite Retreat at Orchard View Lavender Farm
+              </h2>
+              <p className="font-body text-sm text-charcoal/60 mb-4">
+                Friday, 9/18 11:00am&ndash;3:00pm at Orchard View Lavender Farm,
+                Port Murray, NJ
+              </p>
+              <p className="font-body text-charcoal/80 leading-relaxed mb-4">
+                Cynthia Tarantino, Reiki Master, and Stefanie Haberman,
+                Restorative Yoga teacher, hosted this petite retreat for
+                nourishment, connection, and self care in the peaceful garden of
+                the farm.
+              </p>
+              <p className="font-body text-charcoal/80 leading-relaxed">
+                A day of renewal surrounded by rows of fragrant lavender and
+                rolling green hills, weaving together guided breathwork,
+                restorative yoga, individual hands-on Reiki assists, a flower
+                ceremony, and a nourishing lunch.
+              </p>
+            </motion.div>
+          </div>
+        </SectionWrapper>
       </div>
 
       {/* ─── Reiki Restore at LBIF (past) ─── */}
@@ -390,7 +360,7 @@ export default function RetreatFeature() {
                 Reiki + Restore to Bloom into Summer
               </h2>
               <p className="font-body text-sm text-charcoal/60 mb-2">
-                Thursday, 7/16 6:30–8:00pm — Long Beach Island Foundation, Loveladies, NJ
+                Thursday, 7/16 6:30–8:00pm at Long Beach Island Foundation, Loveladies, NJ
               </p>
               <p className="font-body text-charcoal/80 leading-relaxed mb-4">
                 Join Reiki Master/Teacher Cynthia Tarantino for an evening

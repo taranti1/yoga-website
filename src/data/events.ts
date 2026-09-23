@@ -19,7 +19,7 @@ export const upcomingEvents: Event[] = [
     time: "2:00 PM – 3:30 PM",
     location: "with Stefanie & Cynthia",
     description:
-      "An afternoon of restorative yoga and reiki to root and bloom into Spring — guided visualizations, breathwork, essential oils, and individual hands-on reiki.",
+      "An afternoon of restorative yoga and reiki to root and bloom into Spring, with guided visualizations, breathwork, essential oils, and individual hands-on reiki.",
     image: "/images/reiki/training/training-1.jpg",
     servicesAnchor: "reiki-workshops",
     isPast: true,
@@ -48,6 +48,7 @@ export const upcomingEvents: Event[] = [
       "A signature day of renewal weaving together gentle yoga, reiki healing, guided meditation, and mindful connection with nature surrounded by fragrant lavender fields.",
     image: "/images/reiki/retreat/retreat-2.jpg",
     servicesAnchor: "petite-retreat",
+    isPast: true,
   },
   {
     id: "ground-in-autumn",
@@ -56,18 +57,18 @@ export const upcomingEvents: Event[] = [
     time: "7:30 PM – 9:00 PM",
     location: "Alluem Yoga, Cranford, NJ",
     description:
-      "An evening of Reiki and restorative yoga to welcome the Autumnal shift — calming prop-supported poses, individual hands-on Reiki, and a guided aura meditation to release, ground, and reflect on what we want to harvest from summer's growth.",
+      "An evening of Reiki and restorative yoga to welcome the Autumnal shift, with calming prop-supported poses, individual hands-on Reiki, and a guided aura meditation to release, ground, and reflect on what we want to harvest from summer's growth.",
     image: "/images/cynthia/autumn-maple.jpg",
     servicesAnchor: "ground-in-autumn",
   },
   {
     id: "art-of-reiki",
     title: "The Art of Reiki: Level I & II Training",
-    date: "Fall/Winter 2026",
-    time: "Two weekends",
-    location: "New Jersey",
+    date: "October 18 & 25, 2026",
+    time: "10:00 AM – 3:00 PM",
+    location: "Alluem Yoga Studio, Cranford, NJ",
     description:
-      "A transformational two-day Reiki certification training covering attunements, hand placements, symbols, distant healing, chakra balancing, and crystal work.",
+      "A transformational two-day Reiki certification training covering attunements, hand placements, symbols, distant healing, chakra balancing, and crystal work. $425 includes manuals, attunements, hands-on practice, and Reiki I & II certification.",
     image: "/images/reiki/training/training-4.jpg",
     servicesAnchor: "reiki-trainings",
   },

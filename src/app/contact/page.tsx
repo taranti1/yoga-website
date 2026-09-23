@@ -57,7 +57,7 @@ export default function ContactPage() {
             </h2>
             <p className="font-body text-sm text-charcoal/60 mb-8">
               Whether you have a question about classes, want to book a private
-              session, or are interested in hosting a group event — I&apos;m here
+              session, or are interested in hosting a group event, I&apos;m here
               to help.
             </p>
             <ContactForm />
@@ -103,7 +103,7 @@ export default function ContactPage() {
               <p className="font-body text-sm text-charcoal/70 leading-relaxed">
                 I travel throughout Long Beach Island, Cranford, Milburn, and
                 Summit for private yoga and reiki sessions. All you need is a
-                quiet space — I bring everything else.
+                quiet space. I bring everything else.
               </p>
             </div>
 

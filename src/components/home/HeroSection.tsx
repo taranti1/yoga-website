@@ -42,12 +42,12 @@ export default function HeroSection() {
         className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-warm-white/10"
       />
 
-      {/* Content — split into two groups for independent positioning */}
+      {/* Content: split into two groups for independent positioning */}
       <motion.div
         style={{ opacity }}
         className="relative z-10 text-center px-6 max-w-3xl flex flex-col items-center h-[75vh] justify-between pt-[2vh] pb-[6vh]"
       >
-        {/* Top group: title + subtitle — pushed higher */}
+        {/* Top group: title + subtitle, pushed higher */}
         <div>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -67,7 +67,7 @@ export default function HeroSection() {
           </motion.h1>
         </div>
 
-        {/* Bottom group: tagline + CTA — pushed lower */}
+        {/* Bottom group: tagline + CTA, pushed lower */}
         <div>
           <motion.p
             initial={{ opacity: 0, y: 20 }}

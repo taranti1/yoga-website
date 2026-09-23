@@ -8,7 +8,7 @@ export const testimonials: Testimonial[] = [
   {
     name: "Sarah M.",
     quote:
-      "Cynthia has a rare gift for making every person in the room feel seen and supported. Her classes are the highlight of my week — I leave feeling like a completely different person than when I walked in.",
+      "Cynthia has a rare gift for making every person in the room feel seen and supported. Her classes are the highlight of my week. I leave feeling like a completely different person than when I walked in.",
     context: "Vinyasa Flow Student",
   },
   {

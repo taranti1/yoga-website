@@ -10,7 +10,7 @@ import SacredGeometry from "@/components/decorative/SacredGeometry";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Meet Cynthia — a certified yoga instructor and Usui Reiki Master serving communities across New Jersey. Learn about her journey, training, and holistic approach to wellness.",
+    "Meet Cynthia, a certified yoga instructor and Usui Reiki Master serving communities across New Jersey. Learn about her journey, training, and holistic approach to wellness.",
 };
 
 export default function AboutPage() {
@@ -26,7 +26,7 @@ export default function AboutPage() {
       {/* My Story */}
       <SectionWrapper background="warm-white">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-center">
-          {/* Image — left column, spans 5 of 12 */}
+          {/* Image: left column, spans 5 of 12 */}
           <div className="lg:col-span-5">
             <div className="relative aspect-[3/4] rounded-2xl overflow-hidden shadow-lg">
               <Image
@@ -39,7 +39,7 @@ export default function AboutPage() {
             </div>
           </div>
 
-          {/* Text — right column, spans 7 of 12 */}
+          {/* Text: right column, spans 7 of 12 */}
           <div className="lg:col-span-7">
             <h2 className="font-heading text-3xl md:text-4xl lg:text-5xl text-deep-forest font-light mb-8">
               My Story
@@ -75,7 +75,7 @@ export default function AboutPage() {
       {/* Philosophy */}
       <SectionWrapper background="sand">
         <div className="relative flex items-center justify-center py-12">
-          {/* Decorative geometry — behind the quote */}
+          {/* Decorative geometry behind the quote */}
           <SacredGeometry
             variant="flower-of-life"
             size={420}

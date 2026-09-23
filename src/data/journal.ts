@@ -15,7 +15,7 @@ export const posts: JournalPost[] = [
     title: "5 Breathwork Techniques to Calm Your Nervous System",
     excerpt:
       "Your breath is the most powerful tool you carry with you everywhere. These five simple techniques can shift you from fight-or-flight to rest-and-restore in minutes.",
-    content: `Your breath is always with you — and it's one of the most powerful tools you have for regulating your nervous system. When we're stressed, our breathing becomes shallow and rapid, signaling danger to the body. By consciously changing how we breathe, we can activate the parasympathetic nervous system and invite calm back in.
+    content: `Your breath is always with you, and it's one of the most powerful tools you have for regulating your nervous system. When we're stressed, our breathing becomes shallow and rapid, signaling danger to the body. By consciously changing how we breathe, we can activate the parasympathetic nervous system and invite calm back in.
 
 Here are five techniques I teach in my classes and recommend to my private clients:
 
@@ -25,7 +25,7 @@ The simplest and most accessible technique. Inhale for a count of 4, then exhale
 
 ## 2. Box Breathing (Sama Vritti)
 
-Inhale for 4 counts, hold for 4 counts, exhale for 4 counts, hold for 4 counts. This square pattern creates a rhythm that anchors your attention and calms racing thoughts. It's the technique used by Navy SEALs for a reason — it works under pressure.
+Inhale for 4 counts, hold for 4 counts, exhale for 4 counts, hold for 4 counts. This square pattern creates a rhythm that anchors your attention and calms racing thoughts. It's the technique used by Navy SEALs for a reason: it works under pressure.
 
 ## 3. Alternate Nostril Breathing (Nadi Shodhana)
 
@@ -54,7 +54,7 @@ Start with just one technique and practice it daily for a week. You'll be amazed
 
 ## Before Your Session
 
-When you arrive, we'll sit together for a few minutes and talk. I want to understand what's going on in your life — what brought you here, what you're feeling in your body, and what you're hoping to experience. There's no wrong answer. Some people come for physical pain, others for emotional support, and many simply because they feel called to try it.
+When you arrive, we'll sit together for a few minutes and talk. I want to understand what's going on in your life: what brought you here, what you're feeling in your body, and what you're hoping to experience. There's no wrong answer. Some people come for physical pain, others for emotional support, and many simply because they feel called to try it.
 
 You'll stay fully clothed and lie down on a comfortable massage table. I'll cover you with a blanket, put on soft music, and dim the lights.
 
@@ -68,7 +68,7 @@ There's no right or wrong experience. The energy goes where it needs to go.
 
 ## After Your Session
 
-When we finish, I'll give you a few moments to slowly come back. We'll talk about what came up — I may share any intuitive impressions I received, and you can share your experience. I'll offer suggestions for self-care in the hours and days following your session.
+When we finish, I'll give you a few moments to slowly come back. We'll talk about what came up, and I may share any intuitive impressions I received, and you can share your experience. I'll offer suggestions for self-care in the hours and days following your session.
 
 Most people feel deeply relaxed, clear-headed, and lighter after a session. Some notice shifts continuing for several days as the energy integrates. I always recommend drinking plenty of water and being gentle with yourself.
 
@@ -83,7 +83,7 @@ Reiki isn't about believing in anything. It's about being open to receiving. If 
     title: "Creating a Home Practice: Start With 10 Minutes",
     excerpt:
       "You don't need a dedicated yoga room or a full hour to practice at home. All you need is ten minutes, a little space, and the willingness to show up.",
-    content: `I hear this all the time: "I want to practice at home, but I don't know where to start." The good news is that a meaningful home practice doesn't require a perfect setup, a full hour, or advanced knowledge. It just requires showing up — even for ten minutes.
+    content: `I hear this all the time: "I want to practice at home, but I don't know where to start." The good news is that a meaningful home practice doesn't require a perfect setup, a full hour, or advanced knowledge. It just requires showing up, even for ten minutes.
 
 ## Why Ten Minutes?
 
@@ -97,7 +97,7 @@ Here's the framework I share with my students:
 Sit or lie down. Close your eyes. Take five deep breaths. Feel your body make contact with the ground. You don't need to "clear your mind." Just notice what's there.
 
 **Minutes 3-6: Move**
-Choose 3-4 simple poses that feel good in your body. Some suggestions: Cat-Cow to wake up the spine, a gentle twist, a forward fold, and a hip opener like Pigeon or Reclined Butterfly. Hold each for 5-8 breaths. Don't worry about sequencing — just move intuitively.
+Choose 3-4 simple poses that feel good in your body. Some suggestions: Cat-Cow to wake up the spine, a gentle twist, a forward fold, and a hip opener like Pigeon or Reclined Butterfly. Hold each for 5-8 breaths. Don't worry about sequencing, just move intuitively.
 
 **Minutes 7-9: Stillness**
 Choose one pose to hold for 2-3 minutes. A supported Reclined Butterfly or Legs Up the Wall are wonderful options. Use a pillow or blankets for comfort. Let yourself soften and receive.
@@ -109,7 +109,7 @@ Return to seated. Take three deep breaths. Place your hands on your heart. Set a
 
 Pick a time that works with your life, not against it. Morning works for some, evening for others. The best time is the time you'll actually do it.
 
-Create a small dedicated space if you can — even a corner with a rolled-up mat and a candle. Having a visual cue makes a big difference.
+Create a small dedicated space if you can, even a corner with a rolled-up mat and a candle. Having a visual cue makes a big difference.
 
 Be kind to yourself on the days you skip. The practice is about returning, not perfection.
 

@@ -31,7 +31,7 @@ export const yogaStyles: YogaStyle[] = [
     slug: "vinyasa-flow",
     name: "Vinyasa Flow",
     description:
-      "A dynamic, breath-synchronized practice that links movement and breath in a flowing sequence. Each class is thoughtfully sequenced to build heat, cultivate strength, and create space in the body. All levels are welcome — modifications are always offered so you can find the practice that fits your body.",
+      "A dynamic, breath-synchronized practice that links movement and breath in a flowing sequence. Each class is thoughtfully sequenced to build heat, cultivate strength, and create space in the body. All levels are welcome, and modifications are always offered so you can find the practice that fits your body.",
     level: "All Levels",
     duration: "",
     image: "/images/yoga/class-4.jpg",
@@ -93,17 +93,17 @@ export const workshops: Workshop[] = [
     name: "New Moon Yin & Reiki",
     description:
       "Align with the lunar cycle in this special evening workshop. We'll move through a slow yin sequence designed to support release and intention-setting, followed by a group reiki healing. A sacred space for reflection and renewal under the energy of the new moon.",
-    date: "Monthly — check schedule",
+    date: "Monthly, check schedule",
     location: "Cranford, NJ",
     image: "/images/reiki/training/training-1.jpg",
   },
   {
     slug: "reiki-level-1-training",
-    name: "Reiki Level I Training",
+    name: "The Art of Reiki: Level I & II Training",
     description:
-      "Begin your reiki journey with this comprehensive certification course. Learn the history and principles of Usui Reiki, receive your Level I attunement, and practice hands-on healing techniques. You'll leave certified and empowered to practice reiki on yourself and others.",
-    date: "Check schedule for upcoming dates",
-    location: "Summit, NJ",
+      "Begin or deepen your reiki journey with this comprehensive two-day certification course. No prior experience is required, and practicing students are welcome. Learn the history and principles of Usui Reiki, receive your Level I and Level II attunements, and practice hands-on healing, symbols, distant healing, chakra balancing, and crystal work. $425 includes manuals, attunements, and certification.",
+    date: "Sundays, October 18 & 25, 10 AM–3 PM",
+    location: "Alluem Yoga Studio, Cranford, NJ",
     image: "/images/reiki/training/training-4.jpg",
   },
 ];

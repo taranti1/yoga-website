@@ -45,7 +45,7 @@ export default function AboutSnippet() {
           </h2>
           <div className="space-y-4 font-body text-charcoal/80 leading-relaxed">
             <p>
-              I believe yoga and reiki are pathways home — back to the body, back
+              I believe yoga and reiki are pathways home, back to the body, back
               to the breath, back to the truest version of ourselves. My teaching
               is grounded in the belief that healing isn&rsquo;t about fixing what&rsquo;s
               broken, but about remembering what&rsquo;s whole. With over a decade of

@@ -109,17 +109,27 @@ function YogaGrid() {
 
 function ReikiGrid() {
   return (
-    <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
-      {reikiServices.map((service) => (
-        <ServiceCard
-          key={service.slug}
-          image={service.image}
-          title={service.name}
-          description={service.description}
-          badges={[service.format, service.duration]}
-        />
-      ))}
-    </div>
+    <>
+      <p className="font-body text-charcoal/80 leading-relaxed text-center max-w-3xl mx-auto mb-12">
+        Reiki is a gentle, hands-on energy practice that helps release stress and
+        promotes deep relaxation and healing. It works by channeling spiritually
+        guided life force energy through the practitioner to the recipient, using
+        light touch or hands held just above the body. Reiki supports balance in
+        the body&rsquo;s energy centers, clears emotional blockages, enhances
+        mental and emotional clarity, and connects us to our higher self.
+      </p>
+      <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+        {reikiServices.map((service) => (
+          <ServiceCard
+            key={service.slug}
+            image={service.image}
+            title={service.name}
+            description={service.description}
+            badges={[service.format, service.duration]}
+          />
+        ))}
+      </div>
+    </>
   );
 }
 
@@ -128,20 +138,20 @@ function ReikiGrid() {
 const eventSummaries = [
   {
     title: "Petite Reiki Retreat",
-    description: "A signature day of renewal at Orchard View Lavender Farm — gentle yoga, reiki healing, guided meditation, and mindful connection with nature.",
+    description: "A signature day of renewal at Orchard View Lavender Farm with gentle yoga, reiki healing, guided meditation, and mindful connection with nature.",
     anchor: "petite-retreat",
     image: "/images/reiki/retreat/retreat-2.jpg",
   },
   {
     title: "Ground in Autumn",
-    description: "An evening of Reiki and restorative yoga at Alluem Yoga, Cranford — prop-supported poses, hands-on Reiki, and a guided aura meditation for a seasonal reset.",
+    description: "An evening of Reiki and restorative yoga at Alluem Yoga, Cranford with prop-supported poses, hands-on Reiki, and a guided aura meditation for a seasonal reset.",
     anchor: "ground-in-autumn",
     image: "/images/cynthia/autumn-maple.jpg",
     imagePosition: "object-[50%_35%]",
   },
   {
-    title: "Reiki Trainings",
-    description: "Immersive training experiences combining breathwork, restorative yoga, reiki, and nourishing connection in beautiful settings.",
+    title: "The Art of Reiki: Level I & II",
+    description: "A two-day certification training on 10/18 & 10/25 at Alluem Yoga, Cranford covering attunements, symbols, distant healing, chakra balancing, and crystal work.",
     anchor: "reiki-trainings",
     image: "/images/reiki/training/training-4.jpg",
   },

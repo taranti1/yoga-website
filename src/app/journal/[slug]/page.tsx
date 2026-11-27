@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { posts } from "@/data/journal";
+import { posts, publishedPosts, isDraft } from "@/data/journal";
 import SectionWrapper from "@/components/ui/SectionWrapper";
 import LotusIcon from "@/components/decorative/LotusIcon";
+import PostBody from "@/components/journal/PostBody";
 
 export async function generateStaticParams() {
   return posts.map((post) => ({ slug: post.slug }));
@@ -21,6 +22,7 @@ export async function generateMetadata({
   return {
     title: post.title,
     description: post.excerpt,
+    ...(isDraft(post) ? { robots: { index: false, follow: false } } : {}),
   };
 }
 
@@ -36,7 +38,11 @@ export default async function JournalPostPage({
     notFound();
   }
 
-  const relatedPosts = posts.filter((p) => p.slug !== slug).slice(0, 2);
+  const others = publishedPosts().filter((p) => p.slug !== slug);
+  const relatedPosts = [
+    ...others.filter((p) => post.series && p.series === post.series),
+    ...others.filter((p) => !post.series || p.series !== post.series),
+  ].slice(0, 2);
 
   return (
     <>
@@ -52,9 +58,11 @@ export default async function JournalPostPage({
         />
         <div className="absolute inset-0 bg-gradient-to-t from-deep-forest/80 via-deep-forest/30 to-transparent" />
         <div className="relative z-10 w-full mx-auto max-w-[1280px] px-6 md:px-12 lg:px-20 pb-12">
-          <div className="flex items-center gap-3 text-warm-white/60 font-body text-xs mb-4">
+          <div className="flex flex-wrap items-center gap-3 text-warm-white/60 font-body text-xs mb-4">
             <span className="bg-warm-white/20 px-3 py-1 rounded-full">
-              {post.category}
+              {post.series
+                ? `${post.series}${post.seriesDay ? ` \u00b7 Day ${post.seriesDay}` : ""}`
+                : post.category}
             </span>
             <span>{post.date}</span>
             <span>&middot;</span>
@@ -77,38 +85,34 @@ export default async function JournalPostPage({
             Back to Blog
           </Link>
 
-          <article className="prose-custom">
-            {post.content.split("\n\n").map((paragraph, i) => {
-              if (paragraph.startsWith("## ")) {
-                return (
-                  <h2
-                    key={i}
-                    className="font-heading text-2xl text-deep-forest mt-10 mb-4"
-                  >
-                    {paragraph.replace("## ", "")}
-                  </h2>
-                );
-              }
-              if (paragraph.startsWith("**") && paragraph.endsWith("**")) {
-                return (
-                  <h3
-                    key={i}
-                    className="font-body text-base font-semibold text-deep-forest mt-6 mb-2"
-                  >
-                    {paragraph.replace(/\*\*/g, "")}
-                  </h3>
-                );
-              }
-              return (
+          {isDraft(post) && (
+            <p className="mb-10 bg-cream border border-clay/40 rounded-xl px-5 py-4 font-body text-sm text-charcoal/70">
+              <strong className="font-semibold text-deep-forest">
+                Draft preview.
+              </strong>{" "}
+              This post is not listed on the blog and is hidden from search
+              engines. Only people with this exact link can reach it.
+            </p>
+          )}
+
+          <PostBody content={post.content} />
+
+          {post.signoff && (
+            <div className="mt-12">
+              {post.signoff.split("\n").map((line, i) => (
                 <p
                   key={i}
-                  className="font-body text-charcoal/80 leading-relaxed mb-4"
+                  className={
+                    i === post.signoff!.split("\n").length - 1
+                      ? "font-heading text-2xl text-deep-forest font-light"
+                      : "font-body text-charcoal/80 leading-relaxed"
+                  }
                 >
-                  {paragraph}
+                  {line}
                 </p>
-              );
-            })}
-          </article>
+              ))}
+            </div>
+          )}
 
           {/* Author Bio */}
           <div className="mt-16 pt-10 border-t border-sand flex items-center gap-6">

@@ -7,9 +7,92 @@ export interface JournalPost {
   category: string;
   image: string;
   readTime: string;
+  /** Optional series this post belongs to, e.g. "25 Days of Christmas". */
+  series?: string;
+  /** Day number within the series. */
+  seriesDay?: number;
+  /** Sign-off used at the end of the post and in the email version. */
+  signoff?: string;
+  /**
+   * Draft posts are hidden from the blog index, from "Continue Reading", and
+   * from search engines. The page still works at its own URL so you can
+   * preview it and send the email version. Delete this line to publish.
+   */
+  draft?: boolean;
 }
 
+export interface JournalSeries {
+  description: string;
+  /**
+   * A draft series is hidden from the blog index entirely, whatever the
+   * individual posts say. Delete this line on the day it goes live.
+   */
+  draft?: boolean;
+}
+
+/** Series shown with their own header on the blog index. */
+export const series: Record<string, JournalSeries> = {
+  "25 Days of Christmas": {
+    description:
+      "A short daily offering through December: a reflection, a poem, a recipe, and something to carry with you into the season.",
+    // Goes live December 1 — remove this line to show the section publicly.
+    draft: true,
+  },
+};
+
 export const posts: JournalPost[] = [
+  {
+    slug: "25-days-oh-christmas-tree",
+    title: "Oh, Christmas Tree\u2026",
+    draft: true,
+    series: "25 Days of Christmas",
+    seriesDay: 1,
+    excerpt:
+      "Hundreds of firs standing rootless and regal under strings of lights, a Mary Oliver poem, and a cup of golden milk to warm you after a brisk December walk.",
+    content: `Yesterday, Tom and I drove with Thomas and his girlfriend, Samantha, to the Great Swamp Nursery to buy a pine tree to bring into our home. It was an awesome sight to see hundreds of Fraser firs, Balsam firs and Douglas firs, cut at the base of their trunks, knowing they have been grown for this purpose. As their triangular shape cast shadows under the strings of lights, their power to amaze and restore balance made me pause as they stood row by row, rootless and regal. Oh, Christmas tree\u2026
+
+![Fraser fir branches in close detail](/images/journal/christmas-tree.jpg)
+
+## When I Am Among the Trees
+
+> When I am among the trees,
+> especially the willows and the honey locust,
+> equally the beech, the oaks and the pines,
+> they give off such hints of gladness.
+> I would almost say that they save me, and daily.
+>
+> I am so distant from the hope of myself,
+> in which I have goodness, and discernment,
+> and never hurry through the world
+> but walk slowly, and bow often.
+>
+> Around me the trees stir in their leaves
+> and call out, \u201cStay awhile.\u201d
+> The light flows from their branches.
+>
+> And they call again, \u201cIt\u2019s simple,\u201d they say,
+> \u201cand you too have come
+> into the world to do this, to go easy, to be filled
+> with light, and to shine.\u201d
+> -- Mary Oliver
+
+---
+
+To warm up after a brisk December walk, try this recipe for Golden Milk that uses turmeric, cinnamon and honey.
+
+::: link https://downshiftology.com/recipes/turmeric-milk-dairy-free/ | downshiftology.com
+Golden Milk (Turmeric Milk)
+:::
+
+::: Reflection
+Ayurveda, an Indian system of holistic healing, encourages spending time outdoors, connecting with the earth, and breathing fresh air. Walking barefoot on the grass, soaking up sunlight, or listening to the natural sounds around us can ground us in nature\u2019s embrace, calming our nervous system and reducing stress. This connection with nature\u2019s elements helps us feel centered and reminds us of the beauty and simplicity of living in harmony with the world. [Finding harmony and health through Ayurveda](https://www.purushaayurveda.com/articles/finding-harmony-and-health-through-ayurveda)
+:::`,
+    signoff: "With love & light for a season so bright,\nCynthia",
+    date: "December 1, 2026",
+    category: "Seasonal",
+    image: "/images/journal/christmas-tree.jpg",
+    readTime: "3 min read",
+  },
   {
     slug: "breathwork-techniques-calm-nervous-system",
     title: "5 Breathwork Techniques to Calm Your Nervous System",
@@ -120,3 +203,15 @@ Your mat is always there waiting for you. Start with ten minutes. Start today.`,
     readTime: "4 min read",
   },
 ];
+
+/** Posts that should appear anywhere public. */
+export function publishedPosts(): JournalPost[] {
+  return posts.filter(
+    (post) => !post.draft && !(post.series && series[post.series]?.draft),
+  );
+}
+
+/** True when a post should be hidden from listings and search engines. */
+export function isDraft(post: JournalPost): boolean {
+  return Boolean(post.draft || (post.series && series[post.series]?.draft));
+}

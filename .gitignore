@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# large image sources (kept local, web versions live in public/)
+images/cynthia/background/autumn-maple-high-resolution.png

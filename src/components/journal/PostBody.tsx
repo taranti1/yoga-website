@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { parseContent, type Block, type InlineToken } from "@/lib/postContent";
+import { journalImageSizes } from "@/data/journalImages";
 
 function Inline({ tokens }: { tokens: InlineToken[] }) {
   return (
@@ -22,7 +23,7 @@ function Inline({ tokens }: { tokens: InlineToken[] }) {
               href={token.href}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-sage underline underline-offset-4 decoration-sage/40 hover:text-deep-forest hover:decoration-deep-forest/40 transition-colors duration-300"
+              className="text-link font-medium underline underline-offset-[3px] decoration-link/50 decoration-[1.5px] hover:text-link-hover hover:decoration-link-hover transition-colors duration-300"
             >
               {token.value}
             </a>
@@ -47,25 +48,28 @@ function BlockView({ block }: { block: Block }) {
         </h3>
       );
 
-    case "image":
+    case "image": {
+      // Photos keep their own proportions: portrait shots are not cropped to
+      // a landscape box. Falls back to 4:3 if the size is not in the manifest.
+      const size = journalImageSizes[block.src] ?? { width: 1200, height: 900 };
       return (
-        <figure className="my-10 -mx-6 md:mx-0">
-          <div className="relative aspect-[4/3] md:rounded-2xl overflow-hidden shadow-sm">
-            <Image
-              src={block.src}
-              alt={block.alt}
-              fill
-              className="object-cover"
-              sizes="(max-width: 768px) 100vw, 672px"
-            />
-          </div>
+        <figure className="my-10">
+          <Image
+            src={block.src}
+            alt={block.alt}
+            width={size.width}
+            height={size.height}
+            className="mx-auto block h-auto w-auto max-w-full max-h-[80vh] rounded-2xl shadow-sm"
+            sizes="(max-width: 768px) 100vw, 672px"
+          />
           {block.alt && (
-            <figcaption className="font-body text-xs text-charcoal/50 text-center mt-3 px-6 md:px-0">
+            <figcaption className="font-body text-xs text-charcoal/50 text-center mt-3">
               {block.alt}
             </figcaption>
           )}
         </figure>
       );
+    }
 
     case "verse":
       return (
@@ -125,17 +129,17 @@ function BlockView({ block }: { block: Block }) {
           href={block.href}
           target="_blank"
           rel="noopener noreferrer"
-          className="group my-8 flex items-center justify-between gap-4 bg-warm-white border border-sand rounded-xl px-6 py-5 hover:border-sage transition-colors duration-300"
+          className="group my-8 flex items-center justify-between gap-4 bg-cream border border-clay/40 rounded-xl px-6 py-5 hover:border-link hover:bg-sand/60 transition-colors duration-300"
         >
           <span>
-            <span className="block font-heading text-xl text-deep-forest group-hover:text-sage transition-colors duration-300">
+            <span className="block font-heading text-xl text-link group-hover:text-link-hover transition-colors duration-300">
               {block.title}
             </span>
-            <span className="block font-body text-xs text-charcoal/50 mt-1">
+            <span className="block font-body text-xs text-charcoal/60 mt-1">
               {block.source}
             </span>
           </span>
-          <span className="font-body text-sage transition-transform duration-300 group-hover:translate-x-1">
+          <span className="font-body text-link transition-transform duration-300 group-hover:translate-x-1">
             &rarr;
           </span>
         </a>

@@ -6,6 +6,7 @@ import { posts, publishedPosts, isDraft } from "@/data/journal";
 import SectionWrapper from "@/components/ui/SectionWrapper";
 import LotusIcon from "@/components/decorative/LotusIcon";
 import PostBody from "@/components/journal/PostBody";
+import WinterNightHero from "@/components/journal/WinterNightHero";
 
 export async function generateStaticParams() {
   return posts.map((post) => ({ slug: post.slug }));
@@ -48,15 +49,24 @@ export default async function JournalPostPage({
     <>
       {/* Hero */}
       <section className="relative h-[50vh] min-h-[400px] flex items-end overflow-hidden">
-        <Image
-          src={post.image}
-          alt={post.title}
-          fill
-          className="object-cover"
-          priority
-          sizes="100vw"
-        />
-        <div className="absolute inset-0 bg-gradient-to-t from-deep-forest/80 via-deep-forest/30 to-transparent" />
+        {post.series ? (
+          <>
+            <WinterNightHero className="absolute inset-0 h-full w-full" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#060D1C]/75 via-[#060D1C]/20 to-transparent" />
+          </>
+        ) : (
+          <>
+            <Image
+              src={post.image}
+              alt={post.title}
+              fill
+              className="object-cover"
+              priority
+              sizes="100vw"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-deep-forest/80 via-deep-forest/30 to-transparent" />
+          </>
+        )}
         <div className="relative z-10 w-full mx-auto max-w-[1280px] px-6 md:px-12 lg:px-20 pb-12">
           <div className="flex flex-wrap items-center gap-3 text-warm-white/60 font-body text-xs mb-4">
             <span className="bg-warm-white/20 px-3 py-1 rounded-full">
@@ -162,7 +172,9 @@ export default async function JournalPostPage({
                     </div>
                     <div className="p-4">
                       <p className="font-body text-xs text-charcoal/50 mb-1">
-                        {related.category}
+                        {related.series && related.seriesDay
+                          ? `${related.series} · Day ${related.seriesDay}`
+                          : related.category}
                       </p>
                       <h3 className="font-heading text-lg text-deep-forest group-hover:text-sage transition-colors duration-300">
                         {related.title}

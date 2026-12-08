@@ -14,6 +14,7 @@ const BRAND = {
   sand: "#E8DFD0",
   clay: "#C4A882",
   sage: "#8A9A7B",
+  link: "#4F6246",
   deepForest: "#2C3E2D",
   charcoal: "#3A3A3A",
 };
@@ -45,7 +46,7 @@ function inlineHtml(tokens: InlineToken[], origin: string): string {
         case "italic":
           return `<em>${escapeHtml(token.value)}</em>`;
         case "link":
-          return `<a href="${escapeHtml(absolute(token.href, origin))}" style="color:${BRAND.sage};text-decoration:underline;">${escapeHtml(token.value)}</a>`;
+          return `<a href="${escapeHtml(absolute(token.href, origin))}" style="color:${BRAND.link};text-decoration:underline;">${escapeHtml(token.value)}</a>`;
         default:
           return escapeHtml(token.value);
       }
@@ -134,9 +135,9 @@ function blockHtml(block: Block, origin: string): string {
 
     case "linkCard":
       return `<tr><td style="padding:6px 32px 24px;">
-        <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="border-collapse:separate;background-color:${BRAND.warmWhite};border:1px solid ${BRAND.sand};border-radius:12px;">
+        <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="border-collapse:separate;background-color:${BRAND.cream};border:1px solid ${BRAND.sand};border-radius:12px;">
           <tr><td style="padding:20px 24px;">
-            <a href="${escapeHtml(block.href)}" style="font-family:${HEADING_FONT};font-size:21px;color:${BRAND.deepForest};text-decoration:none;">${escapeHtml(block.title)} &rarr;</a>
+            <a href="${escapeHtml(block.href)}" style="font-family:${HEADING_FONT};font-size:21px;color:${BRAND.link};text-decoration:none;">${escapeHtml(block.title)} &rarr;</a>
             <div style="margin-top:4px;font-family:${BODY_FONT};font-size:12px;color:#8a8a8a;">${escapeHtml(block.source)}</div>
           </td></tr>
         </table>
@@ -236,7 +237,7 @@ ${signoff}
   <!-- Read on site -->
   <tr><td align="center" style="padding:30px 32px 34px;">
     <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
-      <td style="background-color:${BRAND.sage};border-radius:999px;">
+      <td style="background-color:${BRAND.link};border-radius:999px;">
         <a href="${escapeHtml(postUrl)}" style="display:inline-block;padding:13px 30px;font-family:${BODY_FONT};font-size:12px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:${BRAND.warmWhite};text-decoration:none;">Read on the website</a>
       </td>
     </tr></table>
@@ -245,11 +246,11 @@ ${signoff}
   <!-- Footer -->
   <tr><td align="center" style="padding:26px 32px 30px;background-color:${BRAND.cream};border-top:1px solid ${BRAND.sand};">
     <div style="font-family:${BODY_FONT};font-size:13px;line-height:1.9;color:#6f6f6f;">
-      <a href="${escapeHtml(origin)}" style="color:${BRAND.sage};text-decoration:none;">Website</a>
+      <a href="${escapeHtml(origin)}" style="color:${BRAND.link};text-decoration:none;">Website</a>
       &nbsp;&middot;&nbsp;
-      <a href="${escapeHtml(origin.replace(/\/$/, ""))}/services" style="color:${BRAND.sage};text-decoration:none;">Classes &amp; Sessions</a>
+      <a href="${escapeHtml(origin.replace(/\/$/, ""))}/services" style="color:${BRAND.link};text-decoration:none;">Classes &amp; Sessions</a>
       &nbsp;&middot;&nbsp;
-      <a href="${escapeHtml(instagram)}" style="color:${BRAND.sage};text-decoration:none;">Instagram</a>
+      <a href="${escapeHtml(instagram)}" style="color:${BRAND.link};text-decoration:none;">Instagram</a>
     </div>
     <div style="margin-top:12px;font-family:${BODY_FONT};font-size:11px;line-height:1.7;color:#9a9a9a;">
       Guiding you home to yourself through yoga and reiki healing.<br />

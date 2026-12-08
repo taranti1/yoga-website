@@ -122,6 +122,21 @@ function blockHtml(block: Block, origin: string): string {
         </table>
       </td></tr>`;
 
+    case "list": {
+      const items = block.items
+        .map(
+          (item) =>
+            `<tr>
+              <td width="14" valign="top" style="padding:0 0 7px;font-family:${BODY_FONT};font-size:16px;line-height:1.7;color:${BRAND.clay};">&bull;</td>
+              <td valign="top" style="padding:0 0 7px;font-family:${BODY_FONT};font-size:15px;line-height:1.7;color:${BRAND.charcoal};">${inlineHtml(item, origin)}</td>
+            </tr>`,
+        )
+        .join("");
+      return `<tr><td style="padding:0 32px 18px;">
+        <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="border-collapse:collapse;">${items}</table>
+      </td></tr>`;
+    }
+
     case "divider":
       return `<tr><td style="padding:14px 32px 28px;" align="center">
         <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
@@ -251,6 +266,9 @@ export function renderPostPlainText(post: JournalPost, origin: string): string {
           `${block.label ? `${block.label}: ` : ""}${plainInline(block.tokens)}`,
           "",
         );
+        break;
+      case "list":
+        lines.push(...block.items.map((item) => `• ${plainInline(item)}`), "");
         break;
       case "linkCard":
         lines.push(`${block.title} — ${block.href}`, "");

@@ -122,6 +122,24 @@ function BlockView({ block }: { block: Block }) {
         </a>
       );
 
+    case "list":
+      return (
+        <ul className="my-6 space-y-2">
+          {block.items.map((item, i) => (
+            <li
+              key={i}
+              className="font-body text-charcoal/80 leading-relaxed pl-5 relative"
+            >
+              <span
+                className="absolute left-0 top-[0.65em] h-1.5 w-1.5 rounded-full bg-clay"
+                aria-hidden="true"
+              />
+              <Inline tokens={item} />
+            </li>
+          ))}
+        </ul>
+      );
+
     case "divider":
       return (
         <div className="my-12 flex items-center justify-center gap-3" aria-hidden="true">

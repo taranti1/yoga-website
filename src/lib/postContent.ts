@@ -12,6 +12,7 @@
  *   ::: link https://example.com | Source name    -> link card
  *   Card title
  *   :::
+ *   - item                                        -> bulleted list
  *   ---                                           -> divider
  *   anything else                                 -> paragraph
  *
@@ -32,6 +33,7 @@ export type Block =
   | { type: "verse"; lines: InlineToken[][]; attribution?: string }
   | { type: "callout"; label?: string; tokens: InlineToken[] }
   | { type: "linkCard"; title: string; href: string; source: string }
+  | { type: "list"; items: InlineToken[][] }
   | { type: "divider" };
 
 const INLINE_RE = /(\*\*[^*]+\*\*|\*[^*]+\*|\[[^\]]+\]\([^)]+\))/g;
@@ -124,6 +126,17 @@ export function parseContent(content: string): Block[] {
         type: "callout",
         label: label || undefined,
         tokens: parseInline(body),
+      });
+      continue;
+    }
+
+    const listLines = chunk.split("\n");
+    if (listLines.every((line) => /^[-*]\s+/.test(line.trim()))) {
+      blocks.push({
+        type: "list",
+        items: listLines.map((line) =>
+          parseInline(line.trim().replace(/^[-*]\s+/, "")),
+        ),
       });
       continue;
     }

@@ -35,18 +35,9 @@ Add `draft: true` to a post, or to a series, to keep it off the public site.
 
 To publish, delete the `draft: true` line and push the site.
 
-### Going live with 25 Days of Christmas
-
-On December 1, open `src/data/journal.ts` and delete these two lines:
-
-1. `draft: true,` inside `"25 Days of Christmas"` in the `series` object — this
-   makes the section appear on the blog.
-2. `draft: true,` on the `25-days-oh-christmas-tree` post — this makes the post
-   itself appear in that section.
-
-Each new post you add in December needs its own `draft: true` only if you want
-to write it ahead of time; otherwise just leave it off and it's live when you
-push.
+The 25 Days of Christmas series is live as of December 7, 2026. Add
+`draft: true` to a new day only if you want to write it ahead of time;
+otherwise leave it off and the post is live as soon as you push.
 
 ## Content syntax
 
@@ -60,6 +51,7 @@ from the same text, so you only write it once.
 | `![Caption text](/images/journal/photo.jpg)` | Full-width photo with caption |
 | Lines starting with `> ` | Poem / quote block (line breaks kept) |
 | `> -- Mary Oliver` as the last line of a quote | Attribution under the quote |
+| `- item` on each line | Bulleted list (recipe ingredients) |
 | `---` | Decorative divider |
 | `::: Reflection` … `:::` | Soft boxed note with "Reflection" label |
 | `::: link https://url \| source.com` → title line → `:::` | Recipe / article link card |

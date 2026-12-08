@@ -35,63 +35,71 @@ export const series: Record<string, JournalSeries> = {
   "25 Days of Christmas": {
     description:
       "A short daily offering through December: a reflection, a poem, a recipe, and something to carry with you into the season.",
-    // Goes live December 1 — remove this line to show the section publicly.
-    draft: true,
   },
 };
 
 export const posts: JournalPost[] = [
   {
-    slug: "25-days-oh-christmas-tree",
-    title: "Oh, Christmas Tree\u2026",
-    draft: true,
+    slug: "25-days-embracing-change",
+    title: "Embracing Change",
     series: "25 Days of Christmas",
     seriesDay: 1,
     excerpt:
-      "Hundreds of firs standing rootless and regal under strings of lights, a Mary Oliver poem, and a cup of golden milk to warm you after a brisk December walk.",
-    content: `Yesterday, Tom and I drove with Thomas and his girlfriend, Samantha, to the Great Swamp Nursery to buy a pine tree to bring into our home. It was an awesome sight to see hundreds of Fraser firs, Balsam firs and Douglas firs, cut at the base of their trunks, knowing they have been grown for this purpose. As their triangular shape cast shadows under the strings of lights, their power to amaze and restore balance made me pause as they stood row by row, rootless and regal. Oh, Christmas tree\u2026
+      "After decades of avoiding shellfish, I tested allergy free today. A reflection on how a choice becomes a habit, a habit becomes a lifestyle, and what opens up when that ends.",
+    content: `> We live in a wondrous flow of birth and death.
+> The end of one experience is the beginning of the next experience,
+> Which quickly comes to its own end,
+> Leading to a new beginning.
+> -- Pema Ch\u00f6dr\u00f6n
 
-![Fraser fir branches in close detail](/images/journal/christmas-tree.jpg)
+![Autumn leaves turning deep red against the bare trees](/images/journal/embracing-change.jpg)
 
-## When I Am Among the Trees
+After consuming a half dozen shrimp and under observation in the allergist office today, I tested allergy free to shellfish and was told I have \u201coutgrown\u201d it. What began decades ago with repeated allergic reactions, and what convinced me to change my diet out of fear of an anaphylactic response, has now ended. This is both disorienting and liberating!
 
-> When I am among the trees,
-> especially the willows and the honey locust,
-> equally the beech, the oaks and the pines,
-> they give off such hints of gladness.
-> I would almost say that they save me, and daily.
->
-> I am so distant from the hope of myself,
-> in which I have goodness, and discernment,
-> and never hurry through the world
-> but walk slowly, and bow often.
->
-> Around me the trees stir in their leaves
-> and call out, \u201cStay awhile.\u201d
-> The light flows from their branches.
->
-> And they call again, \u201cIt\u2019s simple,\u201d they say,
-> \u201cand you too have come
-> into the world to do this, to go easy, to be filled
-> with light, and to shine.\u201d
-> -- Mary Oliver
+What makes me pause is how my choice created a habit and a habit created a lifestyle. Joyfully, it reframes my identity to food: I can cook and eat shellfish at family gatherings and order shellfish appetizers to share when dining out with friends. With this new beginning, a deeper awareness has opened in my heart. By embracing change, it creates space for growth, and the kindness and support of loved ones connects me to gratitude.
 
 ---
 
-To warm up after a brisk December walk, try this recipe for Golden Milk that uses turmeric, cinnamon and honey.
+## Roasted Shrimp Cocktail
 
-::: link https://downshiftology.com/recipes/turmeric-milk-dairy-free/ | downshiftology.com
-Golden Milk (Turmeric Milk)
+For something new, try Roasted Shrimp Cocktail by Ina Garten for an easy holiday appetizer.
+
+### For the Shrimp
+
+- 2 pounds (12 to 15 count) shrimp
+- 1 tablespoon good olive oil
+- 1/2 teaspoon kosher salt
+- 1/2 teaspoon freshly ground black pepper
+
+### For the Sauce
+
+- 1/2 cup Heinz chili sauce
+- 1/2 cup Heinz ketchup
+- 3 tablespoons prepared horseradish
+- 2 teaspoons freshly squeezed lemon juice
+- 1/2 teaspoon Worcestershire sauce
+- 1/4 teaspoon Tabasco sauce
+
+Preheat the oven to 400 degrees.
+
+Peel and devein the shrimp, leaving the tails on. Place them on a sheet pan with the olive oil, salt, and pepper and spread them in one layer. Roast for 8 to 10 minutes, just until pink and firm and cooked through. Set aside to cool.
+
+For the sauce, combine the chili sauce, ketchup, horseradish, lemon juice, Worcestershire sauce, and Tabasco. Serve as a dip with the shrimp.
+
+---
+
+::: Breath Meditation
+Change is constant. This is because the natural order of things is not sameness, but change. We can easily see this in the life cycle of plants and seasons, as buds turn into leaves that then evolve from summer green to autumn gold before they fade and fall to the winter earth. Seasonal changes are something we rely on, even look forward to. Yet we spend a lot of energy trying to resist change in our own life. But the truth is, nothing ever stays the same. Certified yoga therapist, mindfulness teacher and author, Jillian Pransky, offers a practice of breath awareness to help us learn to stay grounded and allow ourselves to move along with change rather than resist it.
 :::
 
-::: Reflection
-Ayurveda, an Indian system of holistic healing, encourages spending time outdoors, connecting with the earth, and breathing fresh air. Walking barefoot on the grass, soaking up sunlight, or listening to the natural sounds around us can ground us in nature\u2019s embrace, calming our nervous system and reducing stress. This connection with nature\u2019s elements helps us feel centered and reminds us of the beauty and simplicity of living in harmony with the world. [Finding harmony and health through Ayurveda](https://www.purushaayurveda.com/articles/finding-harmony-and-health-through-ayurveda)
+::: link https://www.jillianpransky.com/blog/my-favorite-technique-to-navigate-transition | jillianpransky.com
+My favorite 4-minute technique to navigate transition
 :::`,
-    signoff: "With love & light for a season so bright,\nCynthia",
-    date: "December 1, 2026",
+    signoff: "With joy & gratitude,\nCynthia",
+    date: "December 7, 2026",
     category: "Seasonal",
-    image: "/images/journal/christmas-tree.jpg",
-    readTime: "3 min read",
+    image: "/images/journal/embracing-change.jpg",
+    readTime: "4 min read",
   },
   {
     slug: "breathwork-techniques-calm-nervous-system",

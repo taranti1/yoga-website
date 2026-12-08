@@ -204,7 +204,7 @@ export function renderPostEmail(
   <tr><td style="padding:34px 32px 6px;">
     <div style="font-family:${BODY_FONT};font-size:11px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:${BRAND.clay};">${eyebrow}</div>
     <h1 style="margin:12px 0 10px;font-family:${HEADING_FONT};font-size:34px;line-height:1.2;font-weight:400;color:${BRAND.deepForest};">${escapeHtml(post.title)}</h1>
-    <div style="font-family:${BODY_FONT};font-size:12px;color:#8a8a8a;">${escapeHtml(post.date)} &middot; ${escapeHtml(post.readTime)}</div>
+    <div style="font-family:${BODY_FONT};font-size:12px;color:#8a8a8a;">${escapeHtml(post.date)}</div>
   </td></tr>
 
   <tr><td style="padding:22px 32px 6px;"><div style="border-bottom:1px solid ${BRAND.sand};font-size:1px;line-height:1px;">&nbsp;</div></td></tr>

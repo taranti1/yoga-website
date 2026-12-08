@@ -65,8 +65,6 @@ export default async function JournalPostPage({
                 : post.category}
             </span>
             <span>{post.date}</span>
-            <span>&middot;</span>
-            <span>{post.readTime}</span>
           </div>
           <h1 className="font-heading text-4xl md:text-5xl lg:text-6xl text-warm-white font-light max-w-3xl">
             {post.title}

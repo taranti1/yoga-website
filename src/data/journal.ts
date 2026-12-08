@@ -217,6 +217,159 @@ Powers of Observation
     readTime: "4 min read",
   },
   {
+    slug: "25-days-a-pond-a-poem-and-a-prayer",
+    title: "A Pond, a Poem and a Prayer",
+    series: "25 Days of Christmas",
+    seriesDay: 4,
+    excerpt:
+      "Sparrows and blue jays gathering at the pond, a Rosemerry Wahtola Trommer poem about being half open and half covered in ice, sufganiyot for Hanukkah, and Anjali Mudra.",
+    content: `![Birds gathering at a small garden pond beneath evergreen branches](/images/journal/pond-poem-prayer.jpg)
+
+This morning, our pond was a celebratory space for the sparrows, blue jays and robins to gather for a drink of water, to rest or sing a song. Through my bedroom window, the pane\u2019s reflection created a white light illuminating the sanctuary.
+
+## Grace in All Things
+
+> Today the pond is my teacher.
+> Half open, half covered in ice.
+> Look, it seems to say, it is possible
+> for one body to receive the world
+> and at the same time to have a boundary.
+> Meanwhile, the day vacillates
+> between sleet and sun,
+> between warmth and damp chill.
+> Meanwhile, there is this woman who
+> is learning to be more like a pond
+> in early December. Known and unknown.
+> At the clear end, I see both silty bottom
+> and reflection of cloud-thick sky.
+> God, it\u2019s beautiful to be that transparent.
+> But there, at the other end,
+> the pond has established a limit
+> in the exact shape of itself. God,
+> it\u2019s beautiful, that frosty organic sheen.
+> How surely it shelters the world below.
+> -- Rosemerry Wahtola Trommer
+
+---
+
+Sufganiyot, or pillowy donuts, are eaten around the world during Hanukkah, when foods fried in oil symbolize the miracle of the oil that burned for eight days instead of one in the Hanukkah story.
+
+::: link https://www.onceuponachef.com/recipes/sufganiyot-israeli-donuts.html | onceuponachef.com
+Sufganiyot (Israeli Donuts)
+:::
+
+::: Prayer Mudra
+In yoga, we join our palms in Anjali Mudra, or prayer pose, at the start and finish of each class. Joining our palms at our chest helps center our attention, balance energy and sets a silent intention.
+:::
+
+As the Hanukkah miracle is remembered by lighting candles over the next eight days, may we all pray for shared Grace and peace this season of light.`,
+    signoff: "With Love & Light,\nCynthia",
+    date: "December 4, 2026",
+    category: "Seasonal",
+    image: "/images/journal/pond-poem-prayer.jpg",
+    readTime: "3 min read",
+  },
+  {
+    slug: "25-days-staying-in",
+    title: "Staying In",
+    series: "25 Days of Christmas",
+    seriesDay: 5,
+    excerpt:
+      "Amaryllis bulbs tucked in for the cold months, arancini you can make ahead, and a restorative pose called Constructive Rest for when you want to be nestled in too.",
+    content: `![Three amaryllis bulbs sprouting in a white pot of dark soil](/images/journal/staying-in.jpg)
+
+It felt good to get my hands in soil to nestle and tuck in these amaryllis bulbs for the cold months ahead. In spite of the unusually warm weather in Summit, it is the season to stay in for cozy self care. Take time to draw a bath, light a fire, or have something warm and herby steeping in your favorite mug with a soft comfy blanket. You, too, will feel nestled and tucked in and ready to bloom in early Spring.
+
+---
+
+## Arancini
+
+Arancini, or stuffed rice balls, from Williams-Sonoma\u2019s Savoring Italy, can be made ahead and fried just before eating. Delicious dipped in a marinara sauce.
+
+### Ingredients (makes 12 balls)
+
+- 2 1/2 cups chicken broth
+- Pinch of saffron threads, crumbled
+- 1 cup medium grain white rice such as Arborio
+- 1 tbs butter
+- Salt to taste
+- 1/2 cup grated Parmigiano-Reggiano cheese
+- 1 whole egg plus 1 yolk
+- 1 cup all purpose flour
+- 2 cups fine dried bread crumbs
+- 3 egg whites
+- 2 oz prosciutto, chopped
+- 2 oz fresh mozzarella cheese, chopped
+- Vegetable or light olive oil for deep frying
+
+### To prepare the rice
+
+In a saucepan over high heat, combine stock and saffron and bring to a boil. Stir in the rice, butter and salt. Cover, reduce the heat to low and cook until tender, about 18 to 20 minutes. Transfer rice to a bowl and stir in cheese. Let cool slightly then stir in the whole egg and egg yolk. Let cool completely. Spread the flour and bread crumbs separately on 2 dinner plates. In a shallow bowl, lightly beat the egg whites.
+
+### To shape
+
+Moisten your hands with water. Scoop up 1/4 cup of the rice mixture and place it in the cupped palm of your hand. Flatten out the mixture slightly and place about 1/12 of the prosciutto and mozzarella in the center. Mold the rice over the filling, adding a bit more rice if needed to cover it completely. Shape the rice into a ball. Roll ball in the flour, then egg whites to coat completely. Finally, roll the ball in the bread crumbs. Place on a rack to dry for at least 15 minutes. Continue to make 12 balls. Rinse your hands frequently to prevent the rice from sticking to them.
+
+### To fry
+
+In a heavy saucepan or deep-fat fryer, pour in enough oil to cover the rice balls by 1 inch once they are added. Heat oil to 375 degrees on a deep frying thermometer or until the oil sizzles when a bit of egg white is dropped into it. With a slotted spoon or wire skimmer, gently lower a few of the rice balls into the pan; do not crowd the pan. Fry until golden brown and crisp all over, about 2 minutes. Using a slotted spoon, transfer to paper towels to drain. Keep warm while you fry the remaining balls in the same way. Arrange arancini on a warmed platter and serve immediately. Marinara sauce is a delicious accompaniment.
+
+---
+
+::: Inner Retreat
+When you want to bring in care and kindness to your body, try this restorative yoga pose called Constructive Rest. Grab two blankets and place one folded on the floor. Lie your back on the folded blanket with knees bent, feet slightly wider than your hips, and knees resting inward together. Drape the other blanket over your legs. Place your hands on your belly and notice your breath. Take a few deep breaths and follow your long exhales. Stay here for about 5 to 10 minutes to rest in calm and quiet.
+:::
+
+For a full practice, here is a 35 minute pure restorative yoga video with Jillian Pransky, an internationally recognized restorative and mindfulness teacher.
+
+::: link https://www.youtube.com/watch?v=pbOrvAzNUpk | youtube.com
+Pure Restorative Yoga with Jillian Pransky
+:::`,
+    signoff: "With peace,\nCynthia",
+    date: "December 5, 2026",
+    category: "Seasonal",
+    image: "/images/journal/staying-in.jpg",
+    readTime: "5 min read",
+  },
+  {
+    slug: "25-days-sleep-well",
+    title: "Sleep Well",
+    series: "25 Days of Christmas",
+    seriesDay: 6,
+    excerpt:
+      "Photo memories of McGee, our Irish Setter who could fit anywhere, a salmon dinner that helps you rest, and yoga nidra for the state between waking and sleeping.",
+    content: `![McGee, an Irish Setter, asleep upside down on a blanket](/images/journal/sleep-well-mcgee.jpg)
+
+Photo memories of our family dog, McGee, make me smile. She was always resting in a variety of poses and places. For a 65-pound Irish Setter, she could make herself fit anywhere. My fondest memories are of her lifting her head from a nap, on the green leather chair, to watch us at the window as we pulled into the driveway. We could be out for 30 minutes or 4 hours, and the greeting was always the same: wide eyed, tail wagging, and ready to go for a walk.
+
+![Goose resting in a wooden deck chair](/images/journal/sleep-well-goose.jpg)
+
+We now have another dog in our family, Goose, who Olivia and Ben bring home to Summit and to the beach house. When everyone goes to the beach, he sits and waits for their return. This time, the only one napping is me.
+
+---
+
+Nutrition plays a profound role in promoting better sleep quality. Sheri Gaw, a dietitian and owner of Sheri The Plant Strong Dietitian, suggests salmon with brown rice and steamed broccoli for a good night\u2019s rest. \u201cThis is a balanced meal with protein, healthy fat, and complex carbs that promotes blood sugar regulation and a restful night\u2019s sleep,\u201d she explains. Plus, a 2025 review found omega-3 fatty acids, like those found in salmon, to improve sleep quality and quantity. Aim to finish dinner 2 to 3 hours before bed so digestion doesn\u2019t compete with rest. [Dinners for better sleep](https://www.realsimple.com/dinners-for-better-sleep-12286429)
+
+::: link https://www.eatingwell.com/roasted-salmon-broccoli-rice-bowls-11685541 | eatingwell.com
+Roasted Salmon & Broccoli Rice Bowls
+:::
+
+---
+
+## Yoga Nidra
+
+Yoga nidra, also known as yogic sleep, is a guided lying-down relaxation practice that puts you in a deep, restorative state between waking and sleeping while keeping your mind subtly aware. It helps to calm the nervous system, which leads to less stress and better health. It is a practice for anyone, from children to seniors, and can be as short as 5 minutes or as long as an hour. All the body needs to do is lie down on the floor, or sit in a chair, and it is always guided. Here is a link for yoga nidra practices to explore.
+
+::: link https://yogainternational.com/article/view/5-benefits-of-yoga-nidra/ | yogainternational.com
+What Is Yoga Nidra & Its Benefits
+:::`,
+    signoff: "With peace,\nCynthia",
+    date: "December 6, 2026",
+    category: "Seasonal",
+    image: "/images/journal/sleep-well-mcgee.jpg",
+    readTime: "4 min read",
+  },
+  {
     slug: "breathwork-techniques-calm-nervous-system",
     title: "5 Breathwork Techniques to Calm Your Nervous System",
     excerpt:

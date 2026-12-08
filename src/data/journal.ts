@@ -177,6 +177,46 @@ Embracing Every Day as an Opportunity for Awe: A Life Lived in Wonder
     readTime: "4 min read",
   },
   {
+    slug: "25-days-to-observe",
+    title: "To Observe",
+    series: "25 Days of Christmas",
+    seriesDay: 3,
+    excerpt:
+      "An intention to allow the day to unfold rather than make things happen. On Sakshi, witness consciousness, and the heat that rises when we stop looking away.",
+    content: `![A brick house at dusk with a lit Christmas tree and a pink winter sky](/images/journal/to-observe.jpg)
+
+When I awoke to the sunrise on this new day, I set an intention to observe what it brings. Not try to make things happen, but allow things to unfold. It made me pause while in the doing of things. The eating of oatmeal with seeds, nuts and berries was warm and nourishing to my belly, when guiding students in a yoga training I felt joy in being true to my heart, and while walking at sunset, I was surrounded in blessings in the quiet of the trees and the beauty of the pink sky. It was a day of awakenings.
+
+---
+
+This seasonal salad is a delightful mix of colors and textures as pleasing for the eye and the belly.
+
+::: link https://www.loveandlemons.com/beet-salad-recipe/#wprm-recipe-container-60701 | loveandlemons.com
+Beet Salad with Goat Cheese and Balsamic
+:::
+
+---
+
+## Being the Witness
+
+In yoga philosophy, we practice being the witness \u2014 often called Sakshi, or witness consciousness \u2014 which means stepping back to observe your thoughts, emotions, bodily sensation and surroundings without judgement or getting pulled into the drama. That small pause, to observe, creates space to respond with intention rather than react from habit. [Becoming the witness](https://www.yogaforthesoulretreats.com.au/yoga-retreats-blog/becoming-witness)
+
+::: quote Yoga International
+As we pay attention to what is arising in this way, we create what is called tapas or heat. This is not necessarily a physical heat; it is a metaphorical burning, an awakening to what is really happening within the mind or the perceptions. When people first experience tapas, there is often a sense of discomfort, a desire to squirm away from the situation because it is so authentic\u2026But if we stick with the observational practice\u2026then we can gain an incredible insight into the fact that all things do change.
+Simple, clear observation allows us to cut through our own layers of programming, preconception, and habitual perception. We are able to observe closely without much influence from our habitual patterns, and we also become aware of those times when we are driven completely by our old habits of mind and body. Gradually we train both body and mind to be awake, and, little by little, we decondition ourselves from the habits that keep us dull and stuck in the routine of our own suffering.
+We cultivate the ability to observe clearly and\u2026our own body\u2026becomes a laboratory of consciousness, a field of exploration into the truth of our own existence so that, figuratively speaking, our body becomes a temple for open awareness.
+:::
+
+::: link https://yogainternational.com/article/view/powers-of-observation/ | yogainternational.com
+Powers of Observation
+:::`,
+    signoff: "With love & light,\nCynthia",
+    date: "December 3, 2026",
+    category: "Seasonal",
+    image: "/images/journal/to-observe.jpg",
+    readTime: "4 min read",
+  },
+  {
     slug: "breathwork-techniques-calm-nervous-system",
     title: "5 Breathwork Techniques to Calm Your Nervous System",
     excerpt:

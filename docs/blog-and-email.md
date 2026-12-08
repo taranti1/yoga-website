@@ -55,6 +55,7 @@ from the same text, so you only write it once.
 | `---` | Decorative divider |
 | `::: Reflection` … `:::` | Soft boxed note with "Reflection" label |
 | `::: link https://url \| source.com` → title line → `:::` | Recipe / article link card |
+| `::: quote Source name` → one paragraph per line → `:::` | Quotation from someone else, with the source credited underneath |
 | `**bold**`, `*italic*`, `[text](https://url)` | Inline formatting |
 
 ## Photos

@@ -112,6 +112,26 @@ function blockHtml(block: Block, origin: string): string {
         </table>
       </td></tr>`;
 
+    case "quote": {
+      const paragraphs = block.paragraphs
+        .map(
+          (paragraph, i) =>
+            `<p style="margin:${i === 0 ? "0" : "14px"} 0 0;font-family:${BODY_FONT};font-size:15px;line-height:1.75;color:#5a5a5a;">${inlineHtml(paragraph, origin)}</p>`,
+        )
+        .join("");
+      const attribution = block.attribution
+        ? `<p style="margin:14px 0 0;font-family:${BODY_FONT};font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:${BRAND.clay};">${escapeHtml(block.attribution)}</p>`
+        : "";
+      return `<tr><td style="padding:6px 32px 24px;">
+        <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="border-collapse:collapse;">
+          <tr>
+            <td width="3" style="background-color:${BRAND.sand};width:3px;line-height:1px;font-size:1px;">&nbsp;</td>
+            <td style="padding-left:20px;">${paragraphs}${attribution}</td>
+          </tr>
+        </table>
+      </td></tr>`;
+    }
+
     case "linkCard":
       return `<tr><td style="padding:6px 32px 24px;">
         <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="border-collapse:separate;background-color:${BRAND.warmWhite};border:1px solid ${BRAND.sand};border-radius:12px;">
@@ -269,6 +289,11 @@ export function renderPostPlainText(post: JournalPost, origin: string): string {
         break;
       case "list":
         lines.push(...block.items.map((item) => `• ${plainInline(item)}`), "");
+        break;
+      case "quote":
+        lines.push(...block.paragraphs.map((p) => plainInline(p)));
+        if (block.attribution) lines.push(`-- ${block.attribution}`);
+        lines.push("");
         break;
       case "linkCard":
         lines.push(`${block.title} — ${block.href}`, "");

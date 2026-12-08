@@ -100,6 +100,25 @@ function BlockView({ block }: { block: Block }) {
         </aside>
       );
 
+    case "quote":
+      return (
+        <blockquote className="my-8 border-l-2 border-sand pl-6">
+          {block.paragraphs.map((paragraph, i) => (
+            <p
+              key={i}
+              className="font-body text-[0.95rem] text-charcoal/65 leading-[1.8] mb-3 last:mb-0"
+            >
+              <Inline tokens={paragraph} />
+            </p>
+          ))}
+          {block.attribution && (
+            <cite className="block font-body text-xs tracking-[0.12em] uppercase text-clay not-italic mt-4">
+              {block.attribution}
+            </cite>
+          )}
+        </blockquote>
+      );
+
     case "linkCard":
       return (
         <a

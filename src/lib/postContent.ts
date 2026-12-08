@@ -12,6 +12,9 @@
  *   ::: link https://example.com | Source name    -> link card
  *   Card title
  *   :::
+ *   ::: quote Source name                         -> prose quotation
+ *   One paragraph per line.
+ *   :::
  *   - item                                        -> bulleted list
  *   ---                                           -> divider
  *   anything else                                 -> paragraph
@@ -32,6 +35,7 @@ export type Block =
   | { type: "image"; src: string; alt: string }
   | { type: "verse"; lines: InlineToken[][]; attribution?: string }
   | { type: "callout"; label?: string; tokens: InlineToken[] }
+  | { type: "quote"; paragraphs: InlineToken[][]; attribution?: string }
   | { type: "linkCard"; title: string; href: string; source: string }
   | { type: "list"; items: InlineToken[][] }
   | { type: "divider" };
@@ -110,6 +114,21 @@ export function parseContent(content: string): Block[] {
         title,
         href,
         source: source || hostnameOf(href),
+      });
+      continue;
+    }
+
+    if (chunk.startsWith("::: quote")) {
+      const lines = chunk.split("\n");
+      const attribution = lines[0].slice("::: quote".length).trim();
+      const paragraphs = lines
+        .slice(1)
+        .filter((line) => line.trim() !== ":::" && line.trim() !== "")
+        .map((line) => parseInline(line.trim()));
+      blocks.push({
+        type: "quote",
+        paragraphs,
+        attribution: attribution || undefined,
       });
       continue;
     }

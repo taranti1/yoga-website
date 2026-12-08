@@ -96,9 +96,84 @@ Change is constant. This is because the natural order of things is not sameness,
 My favorite 4-minute technique to navigate transition
 :::`,
     signoff: "With joy & gratitude,\nCynthia",
-    date: "December 7, 2026",
+    date: "December 1, 2026",
     category: "Seasonal",
     image: "/images/journal/embracing-change.jpg",
+    readTime: "4 min read",
+  },
+  {
+    slug: "25-days-wonder-of-the-day",
+    title: "Wonder of the Day",
+    series: "25 Days of Christmas",
+    seriesDay: 2,
+    excerpt:
+      "A leafless oak against a topaz sky, its roots mirroring its branches beneath my feet. Blueberry buckwheat pancakes, a morning stillness practice, and a poem about the whisper of ordinary moments.",
+    content: `![A country road winding past autumn hillsides under a bright blue sky](/images/journal/wonder-of-the-day.jpg)
+
+As I took a walk outside today, I was in awe of the leafless oak tree in our side yard. The golden sunlight filtered through its twisted and gnarly branches, and I took a deep breath as they reminded me of my own lungs. Its majestic canopy, spread against the backdrop of the topaz colored sky, dotted with wispy white clouds, brought me to stillness. And beneath my feet lay a mirror image of its canopy, wide and shallow, sourcing water, nutrients and oxygen. Oh, how the season invites us to breathe deep, be still and replenish our body and heart.
+
+---
+
+## Blueberry Buckwheat Pancakes
+
+From The Wanderlust Kitchen, A Spiritual Guide to Healing Recipes from Around the World.
+
+Did you know buckwheat is a seed? It\u2019s high in protein and gluten free. These will feed your belly and your soul.
+
+### Ingredients
+
+- 1 cup buckwheat flour
+- 2 1/2 tsp baking powder
+- 1/4 tsp salt
+- 1 tsp ground cinnamon
+- 1 cup of milk
+- 1 tbsp lemon juice
+- 1 tsp vanilla extract
+- 2 tbsp maple syrup
+- 1/2 cup of blueberries
+- Coconut oil or butter
+
+### Method
+
+In a large bowl combine all the dry ingredients and then mix in the liquid ingredients until a smooth batter is formed. Add the blueberries, then leave the batter to rest in the fridge for 10 minutes.
+
+Once rested, remove the batter from the refrigerator. If the mixture feels too thick, add water to loosen it.
+
+Melt coconut oil (or butter) in a large fry pan on medium heat. Add spoonfuls of the mixture into the pan and cook for about 2 minutes until tiny bubbles form on the surface. Flip, and cook for another 2 minutes.
+
+Enjoy with your favorite toppings.
+
+---
+
+::: Stillness Meditation
+Start your morning with a moment of stillness. Before jumping into your daily tasks, sit quietly and breathe. As you breathe in, remind yourself that this new day is full of potential. As you breathe out, release judgements or expectations. Let this set the tone to embrace the opportunity to experience the wonder of the day.
+:::
+
+## The Whisper of Ordinary Moments
+
+> In the quiet of a common day
+> Underneath the subtle sky,
+> I pause \u2014
+> The world unveils its humble truths.
+>
+> A leaf, a shadow, a whisper of light,
+> Each an echo of the infinite,
+> Ordinary yet profound.
+> How marvelous this simple scene!
+>
+> The heart softens,
+> As wonder seeps through cracks of the mundane,
+> And the simple act of noticing
+> Becomes the greatest adventure.
+> -- David B
+
+::: link https://medium.com/%40dave.drbuni/embracing-every-day-as-an-opportunity-for-awe-a-life-lived-in-wonder-poem-guided-meditation-a444cabf0a7b | medium.com
+Embracing Every Day as an Opportunity for Awe: A Life Lived in Wonder
+:::`,
+    signoff: "With wonder and joy,\nCynthia",
+    date: "December 2, 2026",
+    category: "Seasonal",
+    image: "/images/journal/wonder-of-the-day.jpg",
     readTime: "4 min read",
   },
   {
